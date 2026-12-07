@@ -11,19 +11,9 @@
       "fetchAll": false
     },
     {
-      "name": "시트론 섬의 탐색자들",
-      "path": "https://ccfolia.com/rooms/EKhBXZgi9/chat",
+      "name": "고아나라",
+      "path": "https://ccfolia.com/rooms/r-Y6kn8Yk/chat",
       "fetchAll": false
-    },
-    {
-      "name": "불길한 핏자국",
-      "path": "https://ccfolia.com/rooms/nkDRgd6HK/chat",
-      "fetchAll": true
-    },
-    {
-      "name": "인디조아",
-      "path": "https://ccfolia.com/rooms/xT_3aFhLS/chat",
-      "fetchAll": true
     }
   ]
 }
